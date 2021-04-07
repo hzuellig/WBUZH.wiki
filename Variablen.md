@@ -16,7 +16,7 @@ Die Wertzuweisung erfolgt von rechts nach links. Der Wert rechts vom Gleichheits
 Wir haben nun eine Variable deklariert und ihr einen Wert zugewiesen.<br/>
 Das lässt sich aber auch in einem einzigen Schritt machen:<br/>
 `let durchmesser = 30;`<br/>
-Hier findet ihr Beispielcode einer Anwendung: [Besipiel Variable](https://editor.p5js.org/hzuellig/sketches/NFTAFAfAd)
+Hier findet ihr Beispielcode einer Anwendung: [Beispiel Variable](https://editor.p5js.org/hzuellig/sketches/WKx2TRLWo)
 
 ### Exkurs
 Vielleicht erinnert ihr euch an Platzhalter aus dem Mathematikunterricht: x + 1 = 5; und dann musste man herausfinden, welchen Wert x hat. Es ist wichtig, zu verstehen, dass Variablen in der Programmierung etwas anderes sind! Eine Variable kann ihren Wert ändern! Ihr füllt sie mit einem Wert und diese Füllung könnt ihr laufend ändern. Wenn ich schreibe:<br/>
