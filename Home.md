@@ -6,7 +6,10 @@ In dieser Einheit arbeitest du mit P5.js und bekommst einen Einblick in Creative
 ## Arbeitsumgebung: browserbasierter Editor
 Mit dem Live-Editor kann man eigene Programme (aka Sketches) direkt im Browser ausführen lassen. Sobald ihr einen sogenannten Sketch (=Zeichnung) erstellt, so seht ihr zwei Blöcke Code. Der erste Block heisst setup() und der zweite draw(). In Programmiersprache nennt man solche Blöcke Funktionen. Ihr werdet diese zwei Funktionen für alle eure Sketches brauchen. setup() wird einmal aufgerufen und ausgeführt, nämlich dann, wenn man das Programm startet. draw() dagegen wird Standardmässig 60 Mal in der Sekunde aufgerufen. In setup() gehören Grundeinstellungen wie die Grösse der canvas (=Zeichenfenster). Innerhalb draw() wird gezeichnet. Alle Befehle zum Zeichnen gehören in die draw() Funktion. <br/>
 Ihr könnt den Live Editor benutzen, ohne einen Account anzulegen. Aber falls ihr eure Arbeit speichern möchtet, müsst ihr ein (Gratis) Profil anlegen. (Alternativ kann man die Arbeiten auch lokal speichern)<br/>
-**Todo: **<br/>[https://editor.p5js.org/](https://editor.p5js.org/) in einem modernen Browser (Chrome, Firefox, Safari, Microsoft Edge) aufrufen. 
+
+***
+
+**Todo:**<br/>[https://editor.p5js.org/](https://editor.p5js.org/) in einem modernen Browser (Chrome, Firefox, Safari, Microsoft Edge) aufrufen. 
 
 ## Zeichnen 
 Der Nullpunkt unseres Koordinatensystems liegt in der linken oberen Ecke.<br/> ![Bild Koordinatensystem](https://raw.githubusercontent.com/wiki/hzuellig/Creative_Coding/images/Koordinatensystem.jpg)<br/>
@@ -25,7 +28,10 @@ y1 Number: the y-coordinate of the first point<br/>
 x2 Number: the x-coordinate of the second point<br/>
 y2 Number: the y-coordinate of the second point<br/>
 Am Anfang arbeitet man sehr viel mit der Referenz! Mit der Zeit kennt man die Befehle auswendig :-)<br/>
-**Todo: ** <br/>
+
+***
+
+**Todo:** <br/>
 Mach dich mit den drei Formen vertraut und erstelle einen ersten Sketch, bei dem du sie verwendest. <br/>
 Zur Erinnerung: alle Befehle gehören in die draw Funktion und müssen mit einem Strichpunkt abgeschlossen werden. <br/>
 Falls du ein Beispiel möchtest: https://editor.p5js.org/hzuellig/sketches/sbg3Xljxe
