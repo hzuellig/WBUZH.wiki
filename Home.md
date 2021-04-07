@@ -3,7 +3,7 @@
 
 In dieser Einheit arbeitest du mit P5.js und bekommst einen Einblick in Creative Coding. Dieses aktuelle Gebiet schlägt eine Brücke zwischen Gestaltung und Code und beinhaltet das Erzeugen von Bildern durch Algorithmen. Der Reiz der Arbeit besteht im Wechsel zwischen visueller Erscheinung und regelhafter Beschreibung. Die Arbeitsumgebung P5.js wurde mit dem Ziel entwickelt, Gestaltenden zu ermöglichen, Code als Gestaltungsinstrument zu nutzen.
 
-## Arbeitsumgebung: browserbasierter Editor
+## Browserbasierter Editor
 Mit dem Live-Editor kann man eigene Programme (aka Sketches) direkt im Browser ausführen lassen. Sobald ihr einen sogenannten Sketch (=Zeichnung) erstellt, so seht ihr zwei Blöcke Code. Der erste Block heisst setup() und der zweite draw(). In Programmiersprache nennt man solche Blöcke Funktionen. Ihr werdet diese zwei Funktionen für alle eure Sketches brauchen. setup() wird einmal aufgerufen und ausgeführt, nämlich dann, wenn man das Programm startet. draw() dagegen wird Standardmässig 60 Mal in der Sekunde aufgerufen. In setup() gehören Grundeinstellungen wie die Grösse der canvas (=Zeichenfenster). Innerhalb draw() wird gezeichnet. Alle Befehle zum Zeichnen gehören in die draw() Funktion. <br/>
 Ihr könnt den Live Editor benutzen, ohne einen Account anzulegen. Aber falls ihr eure Arbeit speichern möchtet, müsst ihr ein (Gratis) Profil anlegen. (Alternativ kann man die Arbeiten auch lokal speichern)<br/>
 
