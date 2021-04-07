@@ -31,7 +31,8 @@ Betrachtet das Beispiel [Beispiel Variable](https://editor.p5js.org/hzuellig/ske
 * Auf Zeile 13 wird diese Variable a für die x-Koordinaten der Ellipse verwendet.
 * Auf Zeile 16 wird 60 hinzugezählt. `a+=60;` ist eine Kurzschreibweise für `a=a+60;`
 * Auf Zeile 18 wird diese Variable a für die x-Koordinaten der Ellipse verwendet.
-* etc. 
+* etc. <br/>
+
 Beachte, dass die Zeichenbefehle immer dieselben sind. Was sich ändert, ist der Wert der Variable. <br/>
 Macht eine Kopie dieses Beispiels. Erstellt eine zweite Variable `durchmesser` und verändert sie vor jedem Zeichenschritt. Benutzt die Variable durchmesser statt des fixen Werts 90.<br/>
 Weiterführend: baue ein eigenes Beispiel mit Variablen, Parametrisierung und Wiederholung von Formen.
