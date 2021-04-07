@@ -36,7 +36,6 @@ _By Hcl-hcv_models.svg: Jacob RusHSL_color_solid_dblcone.png: SharkDderivative w
 <br/>**Hue** ist die Farbdimension und bildet sich in der Darstellung auf dem Kreis in 360 Grad ab.<br/>
 **Saturation** ist die Farbsättigung und bildet sich in ab der Horizontalen. Je ungesättigter desto grauer wird es gegen die Mitte.<br/>
 **Lightness** ist die Helligkeitsdimension und bildet sich in der Vertikalen ab. Je heller, desto weisser, je dunkler desto schwärzer.<br/>
-Farbmodus in p5.js: https://p5js.org/reference/#/p5/colorMode colorMode(HSL) stellt den Farbmodus auf HSL um.<br/>
-Dann sind die drei Argumente in fill(180,50,50); (Beispiel) nicht mehr Rot, Grün, Blau sondern Hue, Saturation, Brightness.<br/><br/>
+<br/><br/>
 
 Betrachtet das Beispiel von vorhin im HSL Modus: [Beispiel im HSL Farbmodus](https://editor.p5js.org/hzuellig/sketches/givz7Xu8D)
