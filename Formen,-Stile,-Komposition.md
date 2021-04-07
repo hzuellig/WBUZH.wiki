@@ -38,6 +38,9 @@ Um die Farbe der Füllung zu verändern, könnt ihr den Befehl `fill(255);` verw
 Die Grösse des Sketches gibst du ganz am Anfang in der setup Funktion an. Das erste Argument ist die Breite, das zweite die Höhe. 
 
 ***
+**Alle Angaben zu Objektstil müssen ausgeführt werden, bevor das Objekt auf den Canvas gezeichnet wird! Diese Stilangaben sind so lange gültig, bis du sie durch neue Definitionen ersetzt, d.h. überschreibst.**
+
+***
 **Todo:** <br/>
 Gestalte eine freie Komposition.
 Wähle das Format und positioniere dabei die Formen (weiss, grau, schwarz) bewusst – arbeite mit den oben genannten Prinzipien.
