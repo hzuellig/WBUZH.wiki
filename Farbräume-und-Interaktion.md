@@ -28,10 +28,10 @@ Du hast vielleicht festgestellt, dass es relativ schwierig ist, im RGB Farbmodus
 P5.js bietet uns an, den Farbmodus zu verändern. Mit dem Befehl `colorMode(HSL);` stellen wir den Farbmodus um. <br/>
 Damit ändert sich die inhaltliche Bedeutung der Argumente, die wir den Farbfunktionen (z.Bsp. `fill()`) übergeben. Statt `fill(r,g,b);` (rot, grün, blau) sind es nun Hue, Saturation und Lightness Angaben. <br/>
 ### Die drei Faktoren Hue, Saturation, Lightness
-Ihr könnt in diesem Farbmodus nämlich gezielt die Sättigung oder Helligkeit einer Farbe verändern. Das HSL Farbmodell basiert auf dem Farbkreis [(Link Farbkreis)](https://de.wikipedia.org/wiki/Farbkreis) und ergänzt die Dimensionen Sättigung und Helligkeit einer Farbe. Dreidimensional kann man sich das so vorstellen:
+Ihr könnt in diesem Farbmodus nämlich gezielt die Sättigung oder Helligkeit einer Farbe verändern. Das HSL Farbmodell basiert auf dem Farbkreis [(Link Farbkreis)](https://de.wikipedia.org/wiki/Farbkreis) und ergänzt die Dimensionen Sättigung und Helligkeit einer Farbe. Dreidimensional kann man sich das so vorstellen:<br/>
 [[https://github.com/hzuellig/Creative_Coding/wiki/images/HSL_color_solid_dblcone_chroma_gray.png \| width=400px]]<br/>
 _By Hcl-hcv_models.svg: Jacob RusHSL_color_solid_dblcone.png: SharkDderivative work: SharkD  Talk - Hcl-hcv_models.svgHSL_color_solid_dblcone.png, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=9802536_
-Hue ist die Farbdimension und bildet sich in der Darstellung auf dem Kreis in 360 Grad ab.<br/>
+<br/>Hue ist die Farbdimension und bildet sich in der Darstellung auf dem Kreis in 360 Grad ab.<br/>
 Saturation ist die Farbsättigung und bildet sich in ab der Horizontalen. Je ungesättigter desto grauer wird es gegen die Mitte.<br/>
 Lightness ist die Helligkeitsdimension und bildet sich in der Vertikalen ab. Je heller, desto weisser, je dunkler desto schwärzer.<br/>
 Farbmodus in p5.js: https://p5js.org/reference/#/p5/colorMode colorMode(HSL) stellt den Farbmodus auf HSL um.<br/>
