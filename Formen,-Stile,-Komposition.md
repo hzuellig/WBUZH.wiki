@@ -14,7 +14,7 @@ Mit diesen fünf Beziehungen kann man schon Vieles machen. Zur Inspiration:
 Schreibt zuerst diesen Befehl für ein Rechteck und dann einen Kreis, sieht es so aus.
 `rect(10,190,380,10);`<br/>
 `ellipse(200,200,200,200);`<br/>
-![Reihenfolge Befehle Beispiel](https://raw.githubusercontent.com/wiki/hzuellig/Creative_Coding/images/Reihenfolge.png)
+[[https://raw.githubusercontent.com/wiki/hzuellig/Creative_Coding/images/Reihenfolge.png \| height=300px]]
 Wechselt einmal die Reihenfolge der Zeichnungsbefehle.
 Was passiert und was könnt ihr daraus schliessen?<br/><br/>
 Die Befehle werden von oben nach unten abgearbeitet und gezeichnet. Zeichnet ihr zuerst einen Kreis und dann ein Rechteck, dann liegt das Rechteck auf dem Kreis.
