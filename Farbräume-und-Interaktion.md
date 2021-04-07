@@ -33,7 +33,7 @@ Lightness (Helligkeit) von 0-100 (0 schwarz, 100 weiss, 50 volle Farbe) <br/><br
 Ihr könnt in diesem Farbmodus nämlich gezielt die Sättigung oder Helligkeit einer Farbe verändern. Das HSL Farbmodell basiert auf dem Farbkreis [(Link Farbkreis)](https://de.wikipedia.org/wiki/Farbkreis) und ergänzt die Dimensionen Sättigung und Helligkeit einer Farbe. Dreidimensional kann man sich das so vorstellen:<br/>
 [[https://github.com/hzuellig/Creative_Coding/wiki/images/HSL_color_solid_dblcone_chroma_gray.png \| width=400px]]<br/>
 _By Hcl-hcv_models.svg: Jacob RusHSL_color_solid_dblcone.png: SharkDderivative work: SharkD  Talk - Hcl-hcv_models.svgHSL_color_solid_dblcone.png, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=9802536_
-<br/>**Hue** ist die Farbdimension und bildet sich in der Darstellung auf dem Kreis in 360 Grad ab.<br/>
+<br/><br/>**Hue** ist die Farbdimension und bildet sich in der Darstellung auf dem Kreis in 360 Grad ab.<br/>
 **Saturation** ist die Farbsättigung und bildet sich in ab der Horizontalen. Je ungesättigter desto grauer wird es gegen die Mitte.<br/>
 **Lightness** ist die Helligkeitsdimension und bildet sich in der Vertikalen ab. Je heller, desto weisser, je dunkler desto schwärzer.<br/>
 <br/><br/>
