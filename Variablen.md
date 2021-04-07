@@ -1,9 +1,9 @@
 # Variablen und Parametrisierung von Formen
 [[https://raw.githubusercontent.com/hzuellig/WBUZH/main/Parametrisierung.png \| width=400px]] <br/>
 Ein grosser Reiz von Creative Coding besteht darin, dass Formen parametrisiert werden können. Was heisst das?<br/>
-Der Grafiker Karl Gerstner schreibt in «Programme entwerfen» dazu, <br/>
-_Statt Lösungen für Aufgaben, Programme für Lösungen_ seien zu entwerfen – und dass die Aufgabe zu beschreiben, einen Teil der Lösung sei. Er hat dazu einen morphologischen Kasten entworfen, in dem er Kriterien aufführt, nach denen Wortbilder, Logos aus Buchstaben zu entwerfen seien. Betrachten wir seinen morphologischen Kasten, so sehen wir darin pro Zeile mögliche Ausprägungen, so für Farbton: hell, mittel, dunkel, kombiniert. 
-[[https://raw.githubusercontent.com/hzuellig/WBUZH/main/MorphologischerKasten.png \| width=400px]].
+Der Grafiker **Karl Gerstner** schreibt in «Programme entwerfen» dazu, <br/>
+_Statt Lösungen für Aufgaben, Programme für Lösungen_ seien zu entwerfen – und dass die Aufgabe zu beschreiben, einen Teil der Lösung sei. Er hat dazu einen morphologischen Kasten (unten) entworfen, in dem er Kriterien aufführt, nach denen Wortbilder, Logos aus Buchstaben zu entwerfen seien. Betrachten wir seinen morphologischen Kasten, so sehen wir darin pro Zeile mögliche Ausprägungen, so für Farbton: hell, mittel, dunkel, kombiniert. 
+[[https://raw.githubusercontent.com/hzuellig/WBUZH/main/MorphologischerKasten.png \| width=400px]].<br/>
 Im Creative Coding können diese Aspekte über Variablen abgebildet und variiert werden. 
 ## Variablen
 Was ist eine Variable? Eine Variable speichert einen Wert in einem Container (oder Speicher). Es wird zu einem Platzhalter, der später in einem Programm verwendet werden kann. Variablen können innerhalb eines einzigen Programms mehrfach verwendet werden. Ihr Wert kann sich während der Ausführung des Programms ändern (oder aber auch konstant bleiben).
