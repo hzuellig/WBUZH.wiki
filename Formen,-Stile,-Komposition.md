@@ -33,6 +33,9 @@ Um den Hintergrund zu ändern können wir den Befehl `background(0)` verwenden. 
 `background(color)` und unter Parameter gray Number: specifies a value between white and black  (0-255)<br/>
 Der Befehl  `background(0)` kreiert einen schwarzen Hintergrund.<br/>
 Um die Farbe der Füllung zu verändern, könnt ihr den Befehl `fill(255);` verwenden. Unter fill https://p5js.org/reference/#/p5/fill findet ihr `fill(value)` - auch hier ist der value wieder von 0-255 möglich. 
+### Grösse des Sketches
+`createCanvas(500, 700);`<br/>
+Die Grösse des Sketches gibst du ganz am Anfang in der setup Funktion an. Das erste Argument ist die Breite, das zweite die Höhe. 
 
 ***
 **Todo:** <br/>
