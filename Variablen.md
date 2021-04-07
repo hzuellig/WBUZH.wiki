@@ -1,2 +1,19 @@
 # Variablen und Parametrisierung von Formen
-![](Parametrisierung.png)
+[[https://raw.githubusercontent.com/hzuellig/WBUZH/main/Parametrisierung.png \| width=400px]] <br/>
+Ein grosser Reiz von Creative Coding besteht darin, dass Formen parametrisiert werden können. Was heisst das?<br/>
+Der Grafiker Karl Gerstner schreibt in «Programme entwerfen» dazu, <br/>
+_Statt Lösungen für Aufgaben, Programme für Lösungen_ seien zu entwerfen – und dass die Aufgabe zu beschreiben, einen Teil der Lösung sei. Er hat dazu einen morphologischen Kasten entworfen, in dem er Kriterien aufführt, nach denen Wortbilder, Logos aus Buchstaben zu entwerfen seien. Betrachten wir seinen morphologischen Kasten, so sehen wir darin pro Zeile mögliche Ausprägungen, so für Farbton: hell, mittel, dunkel, kombiniert. 
+[[https://raw.githubusercontent.com/hzuellig/WBUZH/main/MorphologischerKasten.png \| width=400px]].
+Im Creative Coding können diese Aspekte über Variablen abgebildet und variiert werden. 
+## Variablen
+Was ist eine Variable? Eine Variable speichert einen Wert in einem Container (oder Speicher). Es wird zu einem Platzhalter, der später in einem Programm verwendet werden kann. Variablen können innerhalb eines einzigen Programms mehrfach verwendet werden. Ihr Wert kann sich während der Ausführung des Programms ändern (oder aber auch konstant bleiben).
+### Eine Variablen erstellen und verwenden
+Diese Variablen werden zuerst definiert, indem ihr einen Namen festlegt. Den Namen könnt ihr frei wählen, aber er sollte informativ gewählt werden, damit andere Programmiererinnen, die den Code lesen, verstehen, wofür die Variable gebraucht wird. Brauche ich also eine Variable für den Durchmesser von einem Kreis, so nenne ich die Variable `durchmesser`. Für die Deklaration braucht ihr das Schlüsselwort `let` – vollständig ist die Deklaration so
+`let durchmesser;` <br/>
+Diese Variable ist nun deklariert, aber sie hat noch keinen Wert, sie ist `undefined`. Wenn ihr sie benutzen wollt, so kommt eine Errormeldung. Um sie zu benutzen, müsst ihr also noch einen Wert zuweisen. <br/>
+`durchmesser = 30;`<br/>
+Die Wertzuweisung erfolgt von rechts nach links. Der Wert rechts vom Gleichheitszeichen steht dann in der Variable, hier wird die 30 in `durchmesser `geschrieben. Hinterher kann ich die Variable (`durchmesser`) wie eine Zahl benutzen.<br/>
+Wir haben nun eine Variable deklariert und ihr einen Wert zugewiesen.<br/>
+Das lässt sich aber auch in einem einzigen Schritt machen:<br/>
+`let durchmesser = 30;`<br/>
+Hier findet ihr Beispielcode einer Anwendung: [Besipiel Variable](https://editor.p5js.org/hzuellig/sketches/NFTAFAfAd)
