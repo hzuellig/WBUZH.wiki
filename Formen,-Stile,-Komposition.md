@@ -8,4 +8,4 @@ Grösse - Welche Grösse haben die Formen?<br/>
 Proportion - Beziehungen zwischen den Formen<br/>
 
 Mit diesen fünf Beziehungen kann man schon Vieles machen.  
-![Inspiration Formen](Formen.png)
+[[Formen.png]]
