@@ -1,3 +1,10 @@
+**Dieses Wiki enthält eine Reihe von Inputs, Übungen und Links. Ihr arbeitet unterschiedlich schnell und mit unterschiedlichem Vorwissen das ist in Ordnung – ihr müsst nicht alles durcharbeiten. Wichtiger ist, dass ihr auswählt, experimentiert, entwerft, Varianten erstellt und begreift, wie Gestaltung und Code zusammenhängen können. Im Prinzip könnt ihr je nach Vorwissen irgendwo einsteigen, die Schwierigkeitsgrade nehmen aber graduell zu. <br/>
+**
+* Formen zeichnen bietet einen Einstieg für Anfänger
+* Variablen baut auf dem Formen zeichnen auf und führt ein neues Programmierkonzept ein
+* Interaktionen, Farbmodus kann unabhängig von Variablen gemacht werden. Diese Seite steigt ein in etwas Farbenlehre. Ergänzend dazu ist die Übung Interaktion of Colors aufbauend auf Studien von Joseph Albers.
+* Schleifen ist das anspruchsvollste Kapitel und führt ein, wie in JavaScript eine Schleife geschrieben wird. While Schleifen, for Schleifen und doppelte Schleifen werden eingeführt.
+
 # P5.js kennenlernen
 ## Referenz, Arbeitsumgebung, Grundfunktionen
 
