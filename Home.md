@@ -30,8 +30,8 @@ y2 Number: the y-coordinate of the second point<br/>
 Am Anfang arbeitet man sehr viel mit der Referenz! Mit der Zeit kennt man die Befehle auswendig :-)<br/>
 
 ***
-<span style="color:#0d7f73">
+
 **Todo:** <br/>
-Mach dich mit den drei Formen vertraut und erstelle einen ersten Sketch, bei dem du sie verwendest. <br/>
+<span style="color:#0d7f73">Mach dich mit den drei Formen vertraut und erstelle einen ersten Sketch, bei dem du sie verwendest. <br/>
 Zur Erinnerung: alle Befehle gehören in die draw Funktion und müssen mit einem Strichpunkt abgeschlossen werden. <br/>
 Falls du ein Beispiel möchtest: https://editor.p5js.org/hzuellig/sketches/sbg3Xljxe</span>
