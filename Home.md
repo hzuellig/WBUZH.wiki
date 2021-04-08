@@ -1,4 +1,4 @@
-# Einstieg P5.js kennenlernen
+# P5.js kennenlernen
 ## Referenz, Arbeitsumgebung, Grundfunktionen
 
 In dieser Einheit arbeitest du mit P5.js und bekommst einen Einblick in Creative Coding. Dieses aktuelle Gebiet schlägt eine Brücke zwischen Gestaltung und Code und beinhaltet das Erzeugen von Bildern durch Algorithmen. Der Reiz der Arbeit besteht im Wechsel zwischen visueller Erscheinung und regelhafter Beschreibung. Die Arbeitsumgebung P5.js wurde mit dem Ziel entwickelt, Gestaltenden zu ermöglichen, Code als Gestaltungsinstrument zu nutzen.
