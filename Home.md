@@ -9,12 +9,9 @@
 <a href="https://vimeo.com/535234869" target="_blank">[[images/intro.png\| width=600px]]</a><br/>
 **Kurzer Video (60 s), Einblick in Creative Coding Arbeiten aus dem Vorkurs F+F: https://vimeo.com/535234869** <br/>
 Die Arbeiten stammen von Lia Looser, Ben Reusser und Ella Rocca. Den Code könnt ihr euch hier anschauen: <br/>
-Lia Looser<br/>
-https://editor.p5js.org/lia.l/sketches/kyHB48TpI<br/>
+Lia Looser: https://editor.p5js.org/lia.l/sketches/kyHB48TpI<br/>
 Ben Reusser: https://editor.p5js.org/Benen/sketches/jQupv-2Qo<br/>
-
-Ella Rocca:
-https://editor.p5js.org/yasqueenella/sketches/c55z5MXMV<br/>
+Ella Rocca: https://editor.p5js.org/yasqueenella/sketches/c55z5MXMV<br/>
 
 
 # P5.js kennenlernen
