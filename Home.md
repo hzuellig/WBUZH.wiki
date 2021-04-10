@@ -25,7 +25,7 @@ Ihr könnt den Live Editor benutzen, ohne einen Account anzulegen. Aber falls ih
 
 ***
 
-**Todo:**<br/>[https://editor.p5js.org/](https://editor.p5js.org/) in einem modernen Browser (Chrome, Firefox, Safari, Microsoft Edge) aufrufen. 
+:fire: **And now you:**<br/>[https://editor.p5js.org/](https://editor.p5js.org/) in einem modernen Browser (Chrome, Firefox, Safari, Microsoft Edge) aufrufen. 
 
 ## Zeichnen 
 Der Nullpunkt unseres Koordinatensystems liegt in der linken oberen Ecke.<br/> ![Bild Koordinatensystem](https://raw.githubusercontent.com/wiki/hzuellig/Creative_Coding/images/Koordinatensystem.jpg)<br/>
@@ -47,7 +47,7 @@ Am Anfang arbeitet man sehr viel mit der Referenz! Mit der Zeit kennt man die Be
 
 ***
 
-**Todo:** <br/>
+:fire: **And now you:** <br/>
 <span style="color:#0d7f73">Mach dich mit den drei Formen vertraut und erstelle einen ersten Sketch, bei dem du sie verwendest. <br/>
 Zur Erinnerung: alle Befehle gehören in die draw Funktion und müssen mit einem Strichpunkt abgeschlossen werden. <br/>
 Falls du ein Beispiel möchtest: https://editor.p5js.org/hzuellig/sketches/sbg3Xljxe</span>
