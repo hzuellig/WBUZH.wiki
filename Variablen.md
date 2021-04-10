@@ -25,7 +25,7 @@ Vielleicht erinnert ihr euch an Platzhalter aus dem Mathematikunterricht: x + 1 
 So etwas wäre in Mathematik Unsinn. In der Programmierung bedeutet es aber, dass der Wert der Variable `durchmesser `hinterher 60 sein wird. Nach Zeile ist ist er 30 (der Wert 30 wird von links nach rechts in die Variable geschrieben). In Zeile 2 werden zum bisherigen Wert (30) nochmals 30 hinzugezählt (=60). Das Resultat dieser Operation wird wieder in die Variable durchmesser links geschrieben. <br/>
 
 ***
-**Todo:**
+:fire: **And now you try:** 
 Betrachtet das Beispiel [Beispiel Variable](https://editor.p5js.org/hzuellig/sketches/5nAuvxsGv) 
 * Auf Zeile 10 wird eine Variable deklariert und mit dem Wert 0 befüllt.
 * Auf Zeile 13 wird diese Variable a für die x-Koordinaten der Ellipse verwendet.
@@ -35,6 +35,6 @@ Betrachtet das Beispiel [Beispiel Variable](https://editor.p5js.org/hzuellig/ske
 
 Beachte, dass die Zeichenbefehle immer dieselben sind. Was sich ändert, ist der Wert der Variable. <br/>
 Macht eine Kopie dieses Beispiels. Erstellt eine zweite Variable `durchmesser` und verändert sie vor jedem Zeichenschritt. Benutzt die Variable durchmesser statt des fixen Werts 90.<br/>
-Weiterführend: baue ein eigenes Beispiel mit Variablen, Parametrisierung und Wiederholung von Formen.<br/><br/>
+:fire: :fire: Weiterführend: Baue ein eigenes Beispiel mit Variablen, Parametrisierung und Wiederholung von Formen.<br/><br/>
 Zur Inspiration ein paar Resultate aus dem Unterricht, die auf der Basis dieses Beispiels entstanden sind:<br/>
 [[images/variablen.png \| width=800px]] <br/>
