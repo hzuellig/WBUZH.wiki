@@ -22,9 +22,10 @@ In der `for` Schleife ist bekannt, wie oft die Schleife laufen soll. Wir schauen
 Pseudocode:<br/>
 `while (CONDITION) {` <br/>
   `// Teil der Schleife` <br/>
-`}`<br/>
+`}`
+<br/>
 Das `while` bezieht sich auf den Codeblock zwischen den {} Klammern. Dieser wird solange ausgeführt solange die Kondition in den runden Klammern () wahr ist. Sprichwörtlich: Tue es, solange die Kondition zutrifft. In unserem Beispiel führen wir eine neue Variable `i` ein, welche wir als Zähler verwenden. `i` wird in jedem Durchlauf um 10 erhöht, solange es kleiner als die Höhe des Sketches ist (die Bedingung in den Klammern des while Statements).<br/>
-[Beispiel](https://editor.p5js.org/hzuellig/sketches/v-fpEF_me)
+Beispiel: https://editor.p5js.org/hzuellig/sketches/v-fpEF_me
 
 ## for
 Bevor wir uns diese im Detail anschauen, überlegen wir, welche Angaben wir dazu brauchen. Wenn du zum Beispiel 10 Liegestützen machen musst, so zählst du mit 1,2,3,4,5.... bis 10. Schauen wir uns das genauer an, so sehen wir da drei Angaben. <br/>
@@ -42,12 +43,13 @@ In Pseudocode:<br/>
 `// Teil der Schleife`<br/>
 `}`<br/>
 <br/>
-[[images/for_schleife_fluss.png\| width=200px]]
+
+[[images/for_schleife_fluss.png \| width=200px]]
+
 <br/>
 Mit init deklarieren wir eine neue Variable, die im Schleifenblock for verwendet wird. Normalerweise verwenden wir den Variablennamen i, aber ihr könnt jeden anderen Namen dafür verwenden. Der mittlere Teil test prüft, ob die Variable i einen bestimmten Wert erreicht hat. Der letzte Teil update ändert den Variablenwert bei jedem Durchlauf (d.h. die Variable wird entweder erhöht oder verkleinert). Auf unsere vorherige Linienzeichnung angewendet, würde eine for-Schleife wie folgt aussehen: <br/>
-[Beispiel für eine for Schleife](https://editor.p5js.org/hzuellig/sketches/g5Od3jCtM)  <br/>
+Beispiel für eine for Schleife: https://editor.p5js.org/hzuellig/sketches/g5Od3jCtM  <br/>
 Ihr seht, der Code wird durch das Schleifenkonstrukt einfacher und übersichtlicher.<br/><br/>
-
 
 Um zu sehen was mit `i` bei jeder Iteration der Schleife passiert, schreibt mal ein `console.log(i)`; in den Schleifenblock.<br/><br/>
 
