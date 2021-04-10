@@ -41,6 +41,6 @@ Die Grösse des Sketches gibst du ganz am Anfang in der setup Funktion an. Das e
 **Alle Angaben zu Objektstil müssen ausgeführt werden, bevor das Objekt auf den Canvas gezeichnet wird! Diese Stilangaben sind so lange gültig, bis du sie durch neue Definitionen ersetzt, d.h. überschreibst.**
 
 ***
-**Todo:** <br/>
+:fire: **And now you try:**  <br/>
 Gestalte eine freie Komposition.
 Wähle das Format und positioniere dabei die Formen (weiss, grau, schwarz) bewusst – arbeite mit den oben genannten Prinzipien.
