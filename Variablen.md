@@ -35,4 +35,6 @@ Betrachtet das Beispiel [Beispiel Variable](https://editor.p5js.org/hzuellig/ske
 
 Beachte, dass die Zeichenbefehle immer dieselben sind. Was sich ändert, ist der Wert der Variable. <br/>
 Macht eine Kopie dieses Beispiels. Erstellt eine zweite Variable `durchmesser` und verändert sie vor jedem Zeichenschritt. Benutzt die Variable durchmesser statt des fixen Werts 90.<br/>
-Weiterführend: baue ein eigenes Beispiel mit Variablen, Parametrisierung und Wiederholung von Formen.
+Weiterführend: baue ein eigenes Beispiel mit Variablen, Parametrisierung und Wiederholung von Formen.<br/><br/>
+Zur Inspiration ein paar Resultate aus dem Unterricht, die auf der Basis dieses Beispiels entstanden sind:<br/>
+[[variablen.png \| width=800px]] <br/>
