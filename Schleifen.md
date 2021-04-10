@@ -68,32 +68,39 @@ Ist i mit dem Wert 400 kleiner oder gleich 400 (width ist auf 400 gesetzt)? Ja�
 Ist i mit dem Wert 410 kleiner oder gleich 400? Nein…. Stop<br/>
 Solange also die Bedingung wahr ist, wird die Schleife ausgeführt. Sobald die Bedingung falsch wird, wird der Code <br/>innerhalb der Schleifenfunktion nicht mehr ausgeführt und die for-Schleife endet.<br/>
 
-### Uebung 
-> Mache ein Duplikat von https://editor.p5js.org/hzuellig/sketches/hdH5-ImpJ und ändere schrittweise alle drei Angaben. Beobachte genau, wie sich die Änderung auswirkt.<br/>
-> 1. Angabe: wo beginnst du zu zählen? **Initialisierung der Laufvariable**.<br/>
-> 2. Angabe: wann hörst du auf? **Durchlauf-Bedingung** <br/>
-> 3. Angabe: um wieviel erhöhst du bei jedem Schritt? **Laufvariable updaten** <br/>
+### Uebungen
+:fire: **And now you try:**
+Mache ein Duplikat von https://editor.p5js.org/hzuellig/sketches/hdH5-ImpJ und ändere schrittweise alle drei Angaben. Beobachte genau, wie sich die Änderung auswirkt.<br/>
+1. Angabe: wo beginnst du zu zählen? **Initialisierung der Laufvariable**.<br/>
+2. Angabe: wann hörst du auf? **Durchlauf-Bedingung** <br/>
+3. Angabe: um wieviel erhöhst du bei jedem Schritt? **Laufvariable updaten** <br/>
 
-### Uebung 
-> Entwirf eine eigene Komposition mit einer Schleife. Du kannst dazu auch deine Übung 2 von Tag 1 verwenden und auf dieser Basis arbeiten (eventuell musst du deine Komposition etwas vereinfachen). <br/>
-### Uebung 
-> Betrachte dieses Beispiel: <br/>
-> [Beispiel](https://editor.p5js.org/hzuellig/sketches/1GmmhWQtp)  <br/>
-> Mache eine Kopie und versuche, den Code umzuschreiben und eine Schleife zu verwenden. <br/>
-> Überlege dir, welche Werte du für die drei Angaben brauchst:
-> 1. Angabe: wo beginnst du zu zählen? **Initialisierung der Laufvariable**.<br/>
-> 2. Angabe: wann hörst du auf? **Durchlauf-Bedingung** <br/>
-> 3. Angabe: um wieviel erhöhst du bei jedem Schritt? **Laufvariable updaten** <br/>
-> Tipp: hier benutzt du die Laufzeitvariable für die x- UND y-Position.
-> Weiterführend: Benutzt die Laufzeitvariable nebst Position noch für etwas anderes. Zum Beispiel für die Strichdicke oder für die Füllfarbe.
+***
 
-### Uebung 
-> Lasst euch von den unten abgebildeten Arbeiten von [Joseph Albers](https://de.wikipedia.org/wiki/Josef_Albers) inspirieren. Er lässt über Strichdicke und Repetition den Eindruck von räumlicher Tiefe entstehen. Könnt ihr mit einem oder mehreren Schlaufen etwas Ähnliches programmieren? <br/>
-> Tipp: für die vieleckige Form benutzt ihr am besten `beginShape()` und `endShape()`<br/>
+:fire: :fire:
+Entwirf eine eigene Komposition mit einer Schleife. Du kannst dazu auch deine Übung 2 von Tag 1 verwenden und auf dieser Basis arbeiten (eventuell musst du deine Komposition etwas vereinfachen). <br/>
 
-> https://p5js.org/reference/#/p5/beginShape <br/><br/>
-> Habt ihr eine Idee, wie ihr die dickeren und dünneren Linien erzeugen könnt?<br/>
-> [[images/josef-albers-study-for-graphic-tectonic-(ascension).jpg]] <br/>
-> [[images/c1f757f75d28918de8e1f12dc52c6a2b.jpg]] <br/>
-> [[images/15Gallery-Albers-I-1_grande.jpg]]<br/>
+***
+
+:fire::fire:
+Betrachte dieses Beispiel: <br/>
+[Beispiel](https://editor.p5js.org/hzuellig/sketches/1GmmhWQtp)  <br/>
+Mache eine Kopie und versuche, den Code umzuschreiben und eine Schleife zu verwenden. <br/>
+Überlege dir, welche Werte du für die drei Angaben brauchst:
+1. Angabe: wo beginnst du zu zählen? **Initialisierung der Laufvariable**.<br/>
+2. Angabe: wann hörst du auf? **Durchlauf-Bedingung** <br/>
+3. Angabe: um wieviel erhöhst du bei jedem Schritt? **Laufvariable updaten** <br/>
+Tipp: hier benutzt du die Laufzeitvariable für die x- UND y-Position.
+Weiterführend: Benutzt die Laufzeitvariable nebst Position noch für etwas anderes. Zum Beispiel für die Strichdicke oder für die Füllfarbe.
+
+***
+
+:fire::fire::fire:
+Lasst euch von den unten abgebildeten Arbeiten von [Joseph Albers](https://de.wikipedia.org/wiki/Josef_Albers) inspirieren. Er lässt über Strichdicke und Repetition den Eindruck von räumlicher Tiefe entstehen. Könnt ihr mit einem oder mehreren Schlaufen etwas Ähnliches programmieren? <br/>
+Tipp: für die vieleckige Form benutzt ihr am besten `beginShape()` und `endShape()`<br/>
+https://p5js.org/reference/#/p5/beginShape <br/><br/>
+Habt ihr eine Idee, wie ihr die dickeren und dünneren Linien erzeugen könnt?<br/>
+[[images/josef-albers-study-for-graphic-tectonic-(ascension).jpg]] <br/>
+[[images/c1f757f75d28918de8e1f12dc52c6a2b.jpg]] <br/>
+[[images/15Gallery-Albers-I-1_grande.jpg]]<br/>
 
