@@ -1,10 +1,10 @@
 # Einführung
 **Dieses Wiki enthält eine Reihe von Inputs, Übungen und Links. Ihr arbeitet unterschiedlich schnell und mit unterschiedlichem Vorwissen das ist in Ordnung – ihr müsst nicht alles durcharbeiten. Wichtiger ist, dass ihr auswählt, experimentiert, entwerft, Varianten erstellt und begreift, wie Gestaltung und Code zusammenhängen können. Im Prinzip könnt ihr je nach Vorwissen irgendwo einsteigen, die Schwierigkeitsgrade nehmen aber graduell zu.** <br/>
 
-* Formen zeichnen bietet einen Einstieg für Anfänger
-* Variablen baut auf dem Formen zeichnen auf und führt ein neues Programmierkonzept ein
-* Interaktionen, Farbmodus kann unabhängig von Variablen gemacht werden. Diese Seite steigt ein in etwas Farbenlehre. Ergänzend dazu ist die Übung Interaktion of Colors aufbauend auf Studien von Joseph Albers.
-* Schleifen ist das anspruchsvollste Kapitel und führt ein, wie in JavaScript eine Schleife geschrieben wird. While Schleifen, for Schleifen und doppelte Schleifen werden eingeführt.
+* [Formen zeichnen](https://github.com/hzuellig/WBUZH/wiki/Formen,-Stile,-Komposition) bietet einen Einstieg für Anfänger
+* [Variablen, Rhythmus, Komposition](https://github.com/hzuellig/WBUZH/wiki/Variablen) baut auf dem Formen zeichnen auf und führt ein neues Programmierkonzept ein
+* [Interaktionen, Farbmodus](https://github.com/hzuellig/WBUZH/wiki/Farbr%C3%A4ume-und-Interaktion) kann unabhängig von Variablen gemacht werden. Diese Seite steigt ein in etwas Farbenlehre. Ergänzend dazu ist die Übung Interaktion of Colors aufbauend auf Studien von Joseph Albers.
+* [Schleifen](https://github.com/hzuellig/WBUZH/wiki/Schleifen) ist das anspruchsvollste Kapitel und führt ein, wie in JavaScript eine Schleife geschrieben wird. While Schleifen, for Schleifen und doppelte Schleifen werden eingeführt.
 
 <a href="https://vimeo.com/535234869" target="_blank">[[images/intro.png\| width=600px]]</a><br/>
 **Kurzer Video (60 s), Einblick in Creative Coding Arbeiten aus dem Vorkurs F+F: https://vimeo.com/535234869** <br/>
