@@ -17,7 +17,7 @@ Wir schauen uns nun an, wie wir diesen Code einfacher schreiben könnten. Es gib
 In der `for` Schleife ist bekannt, wie oft die Schleife laufen soll. Wir schauen uns die beiden Arten an und schreiben das Beispiel oben um. 
 
 ## while
-[[images/while-loop-diagram.png]]
+[[images/while-loop-diagram.png \| width=600px]]
 <br/>
 Pseudocode:<br/>
 `while (CONDITION) {` <br/>
@@ -42,7 +42,7 @@ In Pseudocode:<br/>
 `// Teil der Schleife`<br/>
 `}`<br/>
 <br/>
-[[images/for_schleife_fluss.png]]
+[[images/for_schleife_fluss.png\| width=600px]]
 <br/>
 Mit init deklarieren wir eine neue Variable, die im Schleifenblock for verwendet wird. Normalerweise verwenden wir den Variablennamen i, aber ihr könnt jeden anderen Namen dafür verwenden. Der mittlere Teil test prüft, ob die Variable i einen bestimmten Wert erreicht hat. Der letzte Teil update ändert den Variablenwert bei jedem Durchlauf (d.h. die Variable wird entweder erhöht oder verkleinert). Auf unsere vorherige Linienzeichnung angewendet, würde eine for-Schleife wie folgt aussehen: <br/>
 [Beispiel für eine for Schleife](https://editor.p5js.org/hzuellig/sketches/g5Od3jCtM)  <br/>
