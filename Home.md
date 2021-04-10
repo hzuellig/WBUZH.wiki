@@ -6,8 +6,8 @@
 * Interaktionen, Farbmodus kann unabhängig von Variablen gemacht werden. Diese Seite steigt ein in etwas Farbenlehre. Ergänzend dazu ist die Übung Interaktion of Colors aufbauend auf Studien von Joseph Albers.
 * Schleifen ist das anspruchsvollste Kapitel und führt ein, wie in JavaScript eine Schleife geschrieben wird. While Schleifen, for Schleifen und doppelte Schleifen werden eingeführt.
 
-[[images/intro.png\| width=400px]]<br/>
-**Kurzer Video (60 s), Einblick in Creative Coding Arbeiten, Vorkurs F+F: https://vimeo.com/535234869** <br/>
+[[images/intro.png\| width=600px]]<br/>
+**Kurzer Video (60 s), Einblick in Creative Coding Arbeiten aus dem Vorkurs F+F: https://vimeo.com/535234869** <br/>
 
 
 # P5.js kennenlernen
