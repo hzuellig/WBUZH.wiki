@@ -1,6 +1,7 @@
 # Einführung
 **Dieses Wiki enthält eine Reihe von Inputs, Übungen und Links. Ihr arbeitet unterschiedlich schnell und mit unterschiedlichem Vorwissen das ist in Ordnung – ihr müsst nicht alles durcharbeiten. Wichtiger ist, dass ihr auswählt, experimentiert, entwerft, Varianten erstellt und begreift, wie Gestaltung und Code zusammenhängen können. Im Prinzip könnt ihr je nach Vorwissen irgendwo einsteigen, die Schwierigkeitsgrade nehmen aber graduell zu.** <br/>
 
+* [Auf dieser Seite](https://github.com/hzuellig/WBUZH/wiki/) bekommst du einen Einblick in die Arbeitsumgebung und die Referenz
 * [Formen zeichnen](https://github.com/hzuellig/WBUZH/wiki/Formen,-Stile,-Komposition) bietet einen Einstieg für Anfänger
 * [Variablen, Rhythmus, Komposition](https://github.com/hzuellig/WBUZH/wiki/Variablen) baut auf dem Formen zeichnen auf und führt ein neues Programmierkonzept ein
 * [Interaktionen, Farbmodus](https://github.com/hzuellig/WBUZH/wiki/Farbr%C3%A4ume-und-Interaktion) kann unabhängig von Variablen gemacht werden. Diese Seite steigt ein in etwas Farbenlehre. Ergänzend dazu ist die Übung Interaktion of Colors aufbauend auf Studien von Joseph Albers.
