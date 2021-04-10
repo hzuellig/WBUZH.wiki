@@ -19,7 +19,7 @@ Wir möchten nun ein bisschen Interaktion ausprobieren und mit dem Mauszeiger di
 Probiere, eine Kopie dieses Beispiels zu machen und mouseY für die Farbe des Kreises zu verwenden. <br/>
 
 ***
-**Todo:** <br/>Mache ein eigenes Beispiel und bespiele den RGB Farbwert über mouseX, mouseY. Du kannst die Variablen auch mehrfach verwenden oder mathematische Operationen ausführen. mouseX+10 würde beispielsweise 10 zu dem Wert von mouseX hinzuzählen. Du kannst übrigens die Operationen direkt an der Stelle verwenden, wo du die Argumente übergibst. <br/>
+:fire: **And now you try:** <br/>Mache ein eigenes Beispiel und bespiele den RGB Farbwert über mouseX, mouseY. Du kannst die Variablen auch mehrfach verwenden oder mathematische Operationen ausführen. mouseX+10 würde beispielsweise 10 zu dem Wert von mouseX hinzuzählen. Du kannst übrigens die Operationen direkt an der Stelle verwenden, wo du die Argumente übergibst. <br/>
 `fill(mouseX+10)`<br/>
 Wer etwas Inspiration braucht: https://editor.p5js.org/hzuellig/sketches/7OXILsCFW <br/>
 
