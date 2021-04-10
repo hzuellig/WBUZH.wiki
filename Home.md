@@ -5,8 +5,9 @@
 * [Formen zeichnen](https://github.com/hzuellig/WBUZH/wiki/Formen,-Stile,-Komposition) bietet einen Einstieg für Anfänger
 * [Variablen, Rhythmus, Komposition](https://github.com/hzuellig/WBUZH/wiki/Variablen) baut auf dem Formen zeichnen auf und führt ein neues Programmierkonzept (die Variablen) ein
 * [Interaktionen, Farbmodus](https://github.com/hzuellig/WBUZH/wiki/Farbr%C3%A4ume-und-Interaktion) benutzt eine Systemvariable, steigt ein in etwas Farbenlehre, und behandelt das RGB und das HSL Farbmodell. Ergänzend dazu ist die Übung Interaktion of Colors aufbauend auf Studien von Joseph Albers.
-* [Schleifen](https://github.com/hzuellig/WBUZH/wiki/Schleifen) ist das anspruchsvollste Kapitel und führt ein, wie in JavaScript eine Schleife geschrieben wird. While Schleifen, for Schleifen und schlussendlich auch geschachtelte Schleifen werden eingeführt.
+* [Schleifen](https://github.com/hzuellig/WBUZH/wiki/Schleifen) ist das anspruchsvollste Kapitel und führt ein, wie in JavaScript eine Schleife geschrieben wird. While Schleifen, for Schleifen und schlussendlich auch geschachtelte Schleifen werden eingeführt.<br/>
 
+Übungen sind so markiert: :fire: **And now you try:**
 ***
 **Kurzer Video zum Einstieg (60 s), Einblick in Creative Coding Arbeiten aus dem Vorkurs F+F: https://vimeo.com/535234869** <br/>
 Die Arbeiten stammen von Lia Looser, Ben Reusser und Ella Rocca. Die Konzepte, die wir behandelt hatten, entsprechen denen, die hier behandelt sind – ohne die doppelte Schleife. Den Code ihrer Arbeiten könnt ihr euch hier anschauen: <br/>
