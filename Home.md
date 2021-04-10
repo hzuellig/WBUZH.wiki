@@ -8,15 +8,14 @@
 
 ***
 **Kurzer Video zum Einstieg (60 s), Einblick in Creative Coding Arbeiten aus dem Vorkurs F+F: https://vimeo.com/535234869** <br/>
-Die Arbeiten stammen von Lia Looser, Ben Reusser und Ella Rocca. Die Konzepte, die wir behandelt hatten, entsprechen denen, die hier behandelt sind – ohne die doppelte Schleife.<br/>
-Den Code ihrer Arbeiten könnt ihr euch hier anschauen: <br/>
+Die Arbeiten stammen von Lia Looser, Ben Reusser und Ella Rocca. Die Konzepte, die wir behandelt hatten, entsprechen denen, die hier behandelt sind – ohne die doppelte Schleife. Den Code ihrer Arbeiten könnt ihr euch hier anschauen: <br/>
 Lia Looser: https://editor.p5js.org/lia.l/sketches/kyHB48TpI<br/>
 Ben Reusser: https://editor.p5js.org/Benen/sketches/jQupv-2Qo<br/>
 Ella Rocca: https://editor.p5js.org/yasqueenella/sketches/c55z5MXMV<br/>
 
 
 <a href="https://vimeo.com/535234869" target="_blank">[[images/intro.png\| width=600px]]</a><br/>
-
+***
 
 # P5.js kennenlernen
 ## Referenz, Arbeitsumgebung, Grundfunktionen
