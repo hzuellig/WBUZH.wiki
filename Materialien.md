@@ -3,7 +3,7 @@
 ## Einführung
 
 * [Getting Started with p5.js](https://www.oreilly.com/library/view/make-getting-started/9781457186769/)
-* [Video Tutorials von Daniel Shiffman] (https://thecodingtrain.com/)
+* [Video Tutorials von Daniel Shiffman] (https://thecodingtrain.com/) speziell zu P5.js https://thecodingtrain.com/beginners/p5js/
 
 ## Aufbau
 * Generative Gestaltung mit P5.js http://www.generative-gestaltung.de/2/
